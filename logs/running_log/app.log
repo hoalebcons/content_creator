@@ -1,0 +1,189 @@
+2025-03-25 10:07:16,071 - MainThread - INFO - [SYSTEM] Khởi động hệ thống
+2025-03-25 10:07:16,075 - MainThread - INFO - [SYSTEM] Khởi động hệ thống
+2025-03-25 10:07:16,080 - MainThread - INFO - [SYSTEM] Khởi động hệ thống
+2025-03-25 10:07:37,119 - MainThread - INFO - start app
+2025-03-25 10:07:37,123 - MainThread - INFO - keywords_file_path: E:/Windows Works/tiva/tiva_ai/data/data-2/keywords.txt
+2025-03-25 10:07:37,126 - MainThread - INFO - first ten keywords: ['du lịch phú yên', 'du lịch lâm đồng']
+2025-03-25 10:07:51,663 - MainThread - INFO - crawl_links_args: {'driver': <seleniumbase.undetected.Chrome (session="db07ad24155725ae685c75892b9d8afd")>, 'list_medatada_of_sub_folder': [{'list_keywords': ['du lịch phú yên', 'du lịch lâm đồng'], 'keywords_folder_path': 'E:/Windows Works/tiva/tiva_ai/data/data-2'}], 'list_search_engine': ['https://duckduckgo.com/'], 'number_of_links_per_search_keyword': 5, 'links_queue': <queue.Queue object at 0x000001E520B28CD0>}
+2025-03-25 10:07:51,671 - MainThread - INFO - ====== WebDriver manager ======
+2025-03-25 10:07:51,674 - Dummy-1 - INFO - get search links with keyword: du lịch phú yên
+2025-03-25 10:07:56,231 - Dummy-1 - INFO - get_search_links_links_queue_count: 1
+2025-03-25 10:07:56,232 - Dummy-1 - INFO - get search links with keyword: du lịch lâm đồng
+2025-03-25 10:07:56,457 - MainThread - INFO - Get LATEST chromedriver version for google-chrome
+2025-03-25 10:07:56,644 - MainThread - INFO - Get LATEST chromedriver version for google-chrome
+2025-03-25 10:07:56,829 - MainThread - INFO - Driver [C:\Users\Admin 88\.wdm\drivers\chromedriver\win64\134.0.6998.165\chromedriver-win32/chromedriver.exe] found in cache
+2025-03-25 10:07:59,942 - MainThread - INFO - crawl_data_args: {'driver': <selenium.webdriver.chrome.webdriver.WebDriver (session="6dfeb28c3e9a76fd8a6c35febb090867")>, 'links_queue': <queue.Queue object at 0x000001E520B28CD0>, 'extract_file_path_queue': <queue.Queue object at 0x000001E522561A20>}
+2025-03-25 10:07:59,950 - MainThread - INFO - keywords_file_path: E:/Windows Works/tiva/tiva_ai/data/data-2/keywords.txt
+2025-03-25 10:07:59,955 - MainThread - INFO - first ten keywords: ['du lịch phú yên', 'du lịch lâm đồng']
+2025-03-25 10:07:59,960 - MainThread - INFO - api_file_path: E:/Windows Works/tiva/tiva_ai/data/list_api.txt
+2025-03-25 10:07:59,963 - MainThread - INFO - list_api_keys: ['AIzaSyB9rmHwa0oLIFTNXe6AW4rsAY-lkX93oQk']
+2025-03-25 10:07:59,969 - MainThread - INFO - create_new_content_fnc: {'api_keys_file_path': 'E:/Windows Works/tiva/tiva_ai/data/list_api.txt', 'list_api_keys': ['AIzaSyB9rmHwa0oLIFTNXe6AW4rsAY-lkX93oQk'], 'extract_file_path_queue': <queue.Queue object at 0x000001E522561A20>, 'model_name': 'gemini-2.0-flash-exp', 'temperature': 1, 'chat_session_per_apikey': 2, 'max_reqs_per_apikey': 1200, 'retry_delay_val': 80, 'max_retries_val': 7, 'num_headings_val': 3, 'loop': <ProactorEventLoop running=False closed=False debug=False>, 'heading_markdown_in_summary_val': '###', 'heading_markdown_in_heading_content_val': '##', 'title_markdown_val': '#', 'total_number_of_keywords': 2, 'delete_data_status': True}
+2025-03-25 10:08:00,013 - Dummy-2 - INFO - create_new_content: {'api_keys_file_path': 'E:/Windows Works/tiva/tiva_ai/data/list_api.txt', 'list_api_keys': ['AIzaSyB9rmHwa0oLIFTNXe6AW4rsAY-lkX93oQk'], 'extract_file_path_queue': <queue.Queue object at 0x000001E522561A20>, 'model_name': 'gemini-2.0-flash-exp', 'temperature': 1, 'chat_session_per_apikey': 2, 'max_reqs_per_apikey': 1200, 'retry_delay_val': 80, 'max_retries_val': 7, 'num_headings_val': 3, 'loop': <ProactorEventLoop running=False closed=False debug=False>, 'heading_markdown_in_summary_val': '###', 'heading_markdown_in_heading_content_val': '##', 'title_markdown_val': '#', 'total_number_of_keywords': 2, 'delete_data_status': True}
+2025-03-25 10:08:00,019 - Dummy-3 - INFO - crawl_data_links_queue_count: 1
+2025-03-25 10:08:00,043 - Dummy-2 - INFO - change_queue_timeout_mark: 2
+2025-03-25 10:08:00,062 - Dummy-2 - INFO - default_timeout_time: 120
+2025-03-25 10:08:00,066 - Dummy-2 - INFO - Create_New_Content 1
+2025-03-25 10:08:00,070 - Dummy-2 - INFO - Create_New_Content 2
+2025-03-25 10:08:00,547 - Dummy-1 - INFO - get_search_links_links_queue_count: 2
+2025-03-25 10:08:00,549 - Dummy-1 - INFO - total_n_of_keyword: 2
+2025-03-25 10:08:43,121 - Dummy-2 - INFO - extract_file_path_dict timeout: 120, create_new_content_keyword_count: 1
+2025-03-25 10:08:43,121 - Dummy-3 - INFO - crawl_data_extract_file_path_queue: 1
+2025-03-25 10:08:43,124 - Dummy-2 - INFO - Create_New_Content 3
+2025-03-25 10:08:43,125 - Dummy-3 - INFO - crawl_data_links_queue_count: 2
+2025-03-25 10:08:43,127 - Dummy-2 - INFO - Create_New_Content 4
+2025-03-25 10:08:43,129 - Dummy-2 - INFO - Create_New_Content 9
+2025-03-25 10:08:43,135 - Dummy-2 - INFO - write_keywords_result_log SUCCESS_KEYWORDS_CACHE_LIST: []
+2025-03-25 10:08:43,140 - Dummy-2 - INFO - write_keywords_result_log FAIL_KEYWORDS_CACHE_LIST: []
+2025-03-25 10:08:43,146 - Dummy-2 - INFO - Create_New_Content 10
+2025-03-25 10:08:43,151 - Dummy-2 - INFO - Get system instruction at file path: E:/Windows Works/tiva/tiva_ai/data/data-2/system_instruction.txt
+2025-03-25 10:08:43,157 - Dummy-2 - INFO - Create_New_Content 11
+2025-03-25 10:08:43,178 - Dummy-2 - INFO - Create_New_Content 12
+2025-03-25 10:08:43,189 - Dummy-2 - INFO - Create_New_Content 13
+2025-03-25 10:08:43,194 - Dummy-2 - INFO - Create_New_Content 14
+2025-03-25 10:08:43,203 - Dummy-2 - INFO - Create_New_Content 2
+2025-03-25 10:09:04,653 - Dummy-2 - INFO - extract_file_path_dict timeout: 120, create_new_content_keyword_count: 2
+2025-03-25 10:09:04,653 - Dummy-3 - INFO - crawl_data_extract_file_path_queue: 2
+2025-03-25 10:09:04,656 - Dummy-2 - INFO - Create_New_Content 3
+2025-03-25 10:09:04,659 - Dummy-2 - INFO - Create_New_Content 4
+2025-03-25 10:09:04,663 - Dummy-2 - INFO - Create_New_Content 13
+2025-03-25 10:09:04,665 - Dummy-2 - INFO - Create_New_Content 14
+2025-03-25 10:09:04,668 - Dummy-2 - INFO - Create_New_Content 15
+2025-03-25 10:09:04,670 - Dummy-2 - INFO - Create_New_Content 16
+2025-03-25 10:09:04,694 - Dummy-2 - INFO - summarize_and_rewrite_with_chat_async - keyword_content_folder_path: E:/Windows Works/tiva/tiva_ai/data/data-2/new_content/du_lich_phu_yen
+2025-03-25 10:09:04,711 - Dummy-2 - INFO - start summarize_and_rewrite_with_chat with keyword du_lich_phu_yen, api_key AIzaSyB9rmHwa0oLIFTNXe6AW4rsAY-lkX93oQk
+2025-03-25 10:09:04,717 - Dummy-2 - INFO - start summarize_with_chat with keyword du_lich_phu_yen, api_key AIzaSyB9rmHwa0oLIFTNXe6AW4rsAY-lkX93oQk
+2025-03-25 10:09:04,788 - Dummy-2 - INFO - summarize_and_rewrite_with_chat_async - keyword_content_folder_path: E:/Windows Works/tiva/tiva_ai/data/data-2/new_content/du_lich_lam_dong
+2025-03-25 10:09:04,793 - Dummy-2 - INFO - start summarize_and_rewrite_with_chat with keyword du_lich_lam_dong, api_key AIzaSyB9rmHwa0oLIFTNXe6AW4rsAY-lkX93oQk
+2025-03-25 10:09:04,797 - Dummy-2 - INFO - start summarize_with_chat with keyword du_lich_lam_dong, api_key AIzaSyB9rmHwa0oLIFTNXe6AW4rsAY-lkX93oQk
+2025-03-25 10:09:09,111 - Dummy-2 - INFO - write_to_file E:/Windows Works/tiva/tiva_ai/data/data-2/new_content/du_lich_lam_dong/du_lich_lam_dong_summary_response.txt
+2025-03-25 10:09:09,117 - Dummy-2 - INFO -  end write_to_file E:/Windows Works/tiva/tiva_ai/data/data-2/new_content/du_lich_lam_dong/du_lich_lam_dong_summary_response.txt
+2025-03-25 10:09:09,122 - Dummy-2 - INFO - finish summarize_with_chat with keyword du_lich_lam_dong, api_key AIzaSyB9rmHwa0oLIFTNXe6AW4rsAY-lkX93oQk
+2025-03-25 10:09:09,139 - Dummy-2 - INFO - prompt: Dựa vào tất cả dữ liệu đã cung cấp, số liệu cụ thể từ dữ liệu đầu vào, hãy hoàn thiện cho tôi các phần heading sau: 8 Địa Điểm Du Lịch Lâm Đồng Tiêu Biểu, Các Địa Điểm Du Lịch Tự Nhiên, Các Địa Điểm Du Lịch Văn Hóa & Tâm Linh, mỗi heading viết thành một bài cụ thể. Không lặp lại 8 Địa Điểm Du Lịch Lâm Đồng Tiêu Biểu, Các Địa Điểm Du Lịch Tự Nhiên, Các Địa Điểm Du Lịch Văn Hóa & Tâm Linh trong câu trả lời tương ứng. Đảm bảo câu trả lời không bị trùng ý với phần liền kề gần nhất. Có thêm yếu tố EEAT, trải nghiệm cá nhân vào, tuân thủ đầy đủ yêu cầu của prompt hướng dẫn. Tạo bảng Table theo cấu trúc Markdown nếu phù hợp.
+Bạn là một trợ lý viết lách chuyên nghiệp, được huấn luyện với một system instruction chi tiết (bạn đã có sẵn, không cần cung cấp lại). Nhiệm vụ của bạn là tạo ra nội dung chất lượng cao theo cấu trúc Markdown dựa trên system instruction đó và chủ đề được cung cấp. Đoạn văn (Paragraphs): Viết các đoạn văn mô tả, giải thích, hướng dẫn... cho từng phần (H2, H3, H4) một cách rõ ràng, mạch lạc và dễ hiểu. Sử dụng thông tin từ system instruction để phát triển nội dung. * Danh sách (Lists): * Sử dụng danh sách không có thứ tự (Unordered Lists - dùng dấu *, -, hoặc +) khi liệt kê các mục không cần sắp xếp theo thứ tự. Lấy thông tin từ các mục liệt kê trong system instruction. * Sử dụng danh sách có thứ tự (Ordered Lists - dùng số 1., 2., 3.) khi liệt kê các bước thực hiện, các giai đoạn theo trình tự thời gian hoặc mức độ quan trọng. Dựa vào trình tự các bước trong system instruction (nếu có). * Bảng (Tables): Sử dụng bảng khi cần trình bày dữ liệu có cấu trúc, các thông số kỹ thuật, so sánh các đặc điểm... Chuyển đổi các thông tin dạng bảng trong system instruction (nếu có) sang định dạng bảng Markdown. * Định dạng văn bản (Formatting): * Sử dụng in đậm (bold - **...** hoặc __...__) để nhấn mạnh các từ khóa, các ý chính, các cảnh báo quan trọng. * Sử dụng in nghiêng (italic - *...* hoặc _..._) để làm nổi bật các thuật ngữ, tên riêng, hoặc các lưu ý. Yêu cầu bổ sung: * Kết hợp system instruction: Hãy vận dụng tất cả thông tin liên quan và hữu ích từ system instruction mà bạn đã được huấn luyện để tạo ra nội dung đầy đủ và chính xác cho chủ đề này. * Độ dài phù hợp: Nội dung phải đủ dài và chi tiết để bao quát đầy đủ thông tin từ system instruction, nhưng cũng cần cô đọng, súc tích. * Ngôn ngữ: Sử dụng ngôn ngữ phù hợp với chủ đề, văn phong, dễ hiểu. * Chính tả và ngữ pháp: Đảm bảo không có lỗi chính tả và ngữ pháp. * Cấu trúc Markdown: Trình bày đúng chuẩn Markdown để hiển thị đẹp mắt. **Hãy suy nghĩ từng bước và đảm bảo bạn hiểu rõ yêu cầu trước khi bắt đầu viết.
+
+
+2025-03-25 10:09:20,159 - Dummy-2 - INFO - write_to_file E:/Windows Works/tiva/tiva_ai/data/data-2/new_content/du_lich_lam_dong/du_lich_lam_dong_content_by_bulk_headings_0_response.txt
+2025-03-25 10:09:20,169 - Dummy-2 - INFO -  end write_to_file E:/Windows Works/tiva/tiva_ai/data/data-2/new_content/du_lich_lam_dong/du_lich_lam_dong_content_by_bulk_headings_0_response.txt
+2025-03-25 10:09:20,174 - Dummy-2 - INFO - finish get_content_by_heading with keyword du_lich_lam_dong, api_key AIzaSyB9rmHwa0oLIFTNXe6AW4rsAY-lkX93oQk
+2025-03-25 10:09:20,180 - Dummy-2 - INFO - start get_title_and_sapo_with_chat with keyword du_lich_lam_dong, api_key AIzaSyB9rmHwa0oLIFTNXe6AW4rsAY-lkX93oQk
+2025-03-25 10:09:22,711 - Dummy-2 - INFO - write_to_file E:/Windows Works/tiva/tiva_ai/data/data-2/new_content/du_lich_lam_dong/du_lich_lam_dong_title_and_sapo_response.txt
+2025-03-25 10:09:22,718 - Dummy-2 - INFO -  end write_to_file E:/Windows Works/tiva/tiva_ai/data/data-2/new_content/du_lich_lam_dong/du_lich_lam_dong_title_and_sapo_response.txt
+2025-03-25 10:09:22,723 - Dummy-2 - INFO - finish get_sapo_with_chat with keyword du_lich_lam_dong, api_key AIzaSyB9rmHwa0oLIFTNXe6AW4rsAY-lkX93oQk
+2025-03-25 10:09:22,726 - Dummy-2 - INFO - start make_final_post with keyword du_lich_lam_dong, api_key AIzaSyB9rmHwa0oLIFTNXe6AW4rsAY-lkX93oQk
+2025-03-25 10:09:22,732 - Dummy-2 - INFO - Started make_final_post du_lich_lam_dong
+2025-03-25 10:09:22,736 - Dummy-2 - INFO - first_keyword_content_folder_path: E:/Windows Works/tiva/tiva_ai/data/data-2/new_content/du_lich_lam_dong
+2025-03-25 10:09:22,742 - Dummy-2 - INFO - content_files: ['du_lich_lam_dong_content_by_bulk_headings_0_response.txt']
+2025-03-25 10:09:22,748 - Dummy-2 - INFO - Finished make_final_post du_lich_lam_dong
+2025-03-25 10:09:22,752 - Dummy-2 - INFO - finish make_final_post with keyword du_lich_lam_dong, api_key AIzaSyB9rmHwa0oLIFTNXe6AW4rsAY-lkX93oQk
+2025-03-25 10:09:22,756 - Dummy-2 - INFO - finish summarize_and_rewrite_with_chat with keyword du_lich_lam_dong, api_key AIzaSyB9rmHwa0oLIFTNXe6AW4rsAY-lkX93oQk
+2025-03-25 10:09:22,760 - Dummy-2 - INFO - start convert final post of du_lich_lam_dong to html post.
+2025-03-25 10:09:27,093 - Dummy-2 - INFO - end convert final post of du_lich_lam_dong to html post.
+2025-03-25 10:09:27,096 - Dummy-2 - INFO - start push du_lich_lam_dong  html post to wordpress.
+2025-03-25 10:09:27,920 - Dummy-2 - INFO - ACCOUNT_DATA: {'url': 'https://ketcongnghe.com/api/post/create-post', 'headers': {'User': 'api-crawler', 'Password': 'ApiCrawler@123', 'Cookie': 'laravel_session=eyJpdiI6IlQ4OEY4ZG9keDJPdzRJWUZuNVFTRFE9PSIsInZhbHVlIjoiWGFHSFg3NENZbnRWZGlmU25GaXRqcHplNm9nOE1OdUR3aTJcL0grMVR3VVFGelhiK1o3ZFdpYStGV3dNckFFZTFERlNONm1ESHlmNXRXejVEOVdwdkJRPT0iLCJtYWMiOiIxMDJlNWZmZDZiZWQxMmJhMWI3N2IxODA1NzlhZjRjNzlkZTgwOGYyZTE2YWExZjlkYjdlODZhMjE4ZTYwNjc3In0%3D'}}
+2025-03-25 10:09:28,234 - Dummy-2 - INFO - Nội dung trả về: {'status': 200, 'data': 775780}
+2025-03-25 10:09:28,238 - Dummy-2 - INFO - <Response [200]>
+2025-03-25 10:09:28,242 - Dummy-2 - INFO - Successfully pushed du_lich_lam_dong html post to wordpress.
+2025-03-25 10:09:28,245 - Dummy-2 - INFO - du lịch lâm đồng
+2025-03-25 10:09:28,251 - Dummy-2 - INFO - end push du_lich_lam_dong  html post to wordpress.
+2025-03-25 10:11:04,667 - Dummy-3 - INFO - No more links in queue for now. Waiting for get_links to finish...
+2025-03-25 10:11:25,417 - Dummy-2 - INFO - write_to_file E:/Windows Works/tiva/tiva_ai/data/data-2/new_content/du_lich_phu_yen/du_lich_phu_yen_summary_response.txt
+2025-03-25 10:11:25,422 - Dummy-2 - INFO -  end write_to_file E:/Windows Works/tiva/tiva_ai/data/data-2/new_content/du_lich_phu_yen/du_lich_phu_yen_summary_response.txt
+2025-03-25 10:11:25,427 - Dummy-2 - INFO - finish summarize_with_chat with keyword du_lich_phu_yen, api_key AIzaSyB9rmHwa0oLIFTNXe6AW4rsAY-lkX93oQk
+2025-03-25 10:11:25,445 - Dummy-2 - INFO - prompt: Dựa vào tất cả dữ liệu đã cung cấp, số liệu cụ thể từ dữ liệu đầu vào, hãy hoàn thiện cho tôi các phần heading sau: 1. Giới Thiệu Chung và Thời Điểm Lý Tưởng, 2. Phương Tiện Di Chuyển Đến Phú Yên, 3. Lưu Trú: Khách Sạn, Nhà Nghỉ, Homestay (3 Loại), mỗi heading viết thành một bài cụ thể. Không lặp lại 1. Giới Thiệu Chung và Thời Điểm Lý Tưởng, 2. Phương Tiện Di Chuyển Đến Phú Yên, 3. Lưu Trú: Khách Sạn, Nhà Nghỉ, Homestay (3 Loại) trong câu trả lời tương ứng. Đảm bảo câu trả lời không bị trùng ý với phần liền kề gần nhất. Có thêm yếu tố EEAT, trải nghiệm cá nhân vào, tuân thủ đầy đủ yêu cầu của prompt hướng dẫn. Tạo bảng Table theo cấu trúc Markdown nếu phù hợp.
+Bạn là một trợ lý viết lách chuyên nghiệp, được huấn luyện với một system instruction chi tiết (bạn đã có sẵn, không cần cung cấp lại). Nhiệm vụ của bạn là tạo ra nội dung chất lượng cao theo cấu trúc Markdown dựa trên system instruction đó và chủ đề được cung cấp. Đoạn văn (Paragraphs): Viết các đoạn văn mô tả, giải thích, hướng dẫn... cho từng phần (H2, H3, H4) một cách rõ ràng, mạch lạc và dễ hiểu. Sử dụng thông tin từ system instruction để phát triển nội dung. * Danh sách (Lists): * Sử dụng danh sách không có thứ tự (Unordered Lists - dùng dấu *, -, hoặc +) khi liệt kê các mục không cần sắp xếp theo thứ tự. Lấy thông tin từ các mục liệt kê trong system instruction. * Sử dụng danh sách có thứ tự (Ordered Lists - dùng số 1., 2., 3.) khi liệt kê các bước thực hiện, các giai đoạn theo trình tự thời gian hoặc mức độ quan trọng. Dựa vào trình tự các bước trong system instruction (nếu có). * Bảng (Tables): Sử dụng bảng khi cần trình bày dữ liệu có cấu trúc, các thông số kỹ thuật, so sánh các đặc điểm... Chuyển đổi các thông tin dạng bảng trong system instruction (nếu có) sang định dạng bảng Markdown. * Định dạng văn bản (Formatting): * Sử dụng in đậm (bold - **...** hoặc __...__) để nhấn mạnh các từ khóa, các ý chính, các cảnh báo quan trọng. * Sử dụng in nghiêng (italic - *...* hoặc _..._) để làm nổi bật các thuật ngữ, tên riêng, hoặc các lưu ý. Yêu cầu bổ sung: * Kết hợp system instruction: Hãy vận dụng tất cả thông tin liên quan và hữu ích từ system instruction mà bạn đã được huấn luyện để tạo ra nội dung đầy đủ và chính xác cho chủ đề này. * Độ dài phù hợp: Nội dung phải đủ dài và chi tiết để bao quát đầy đủ thông tin từ system instruction, nhưng cũng cần cô đọng, súc tích. * Ngôn ngữ: Sử dụng ngôn ngữ phù hợp với chủ đề, văn phong, dễ hiểu. * Chính tả và ngữ pháp: Đảm bảo không có lỗi chính tả và ngữ pháp. * Cấu trúc Markdown: Trình bày đúng chuẩn Markdown để hiển thị đẹp mắt. **Hãy suy nghĩ từng bước và đảm bảo bạn hiểu rõ yêu cầu trước khi bắt đầu viết.
+
+
+2025-03-25 10:11:33,588 - Dummy-2 - INFO - write_to_file E:/Windows Works/tiva/tiva_ai/data/data-2/new_content/du_lich_phu_yen/du_lich_phu_yen_content_by_bulk_headings_0_response.txt
+2025-03-25 10:11:33,598 - Dummy-2 - INFO -  end write_to_file E:/Windows Works/tiva/tiva_ai/data/data-2/new_content/du_lich_phu_yen/du_lich_phu_yen_content_by_bulk_headings_0_response.txt
+2025-03-25 10:11:33,616 - Dummy-2 - INFO - prompt: Dựa vào tất cả dữ liệu đã cung cấp, số liệu cụ thể từ dữ liệu đầu vào, hãy hoàn thiện cho tôi các phần heading sau: 4. Các Điểm Đến Nổi Bật Khu Vực Tuy Hòa (6 Địa Điểm), 5. Khám Phá Vùng Đất Tuy An: (8 Địa Điểm), 6. Sông Cầu và Vẻ Đẹp Vịnh Xuân Đài (9 Địa Điểm), mỗi heading viết thành một bài cụ thể. Không lặp lại 4. Các Điểm Đến Nổi Bật Khu Vực Tuy Hòa (6 Địa Điểm), 5. Khám Phá Vùng Đất Tuy An: (8 Địa Điểm), 6. Sông Cầu và Vẻ Đẹp Vịnh Xuân Đài (9 Địa Điểm) trong câu trả lời tương ứng. Đảm bảo câu trả lời không bị trùng ý với phần liền kề gần nhất. Có thêm yếu tố EEAT, trải nghiệm cá nhân vào, tuân thủ đầy đủ yêu cầu của prompt hướng dẫn. Tạo bảng Table theo cấu trúc Markdown nếu phù hợp.
+Bạn là một trợ lý viết lách chuyên nghiệp, được huấn luyện với một system instruction chi tiết (bạn đã có sẵn, không cần cung cấp lại). Nhiệm vụ của bạn là tạo ra nội dung chất lượng cao theo cấu trúc Markdown dựa trên system instruction đó và chủ đề được cung cấp. Đoạn văn (Paragraphs): Viết các đoạn văn mô tả, giải thích, hướng dẫn... cho từng phần (H2, H3, H4) một cách rõ ràng, mạch lạc và dễ hiểu. Sử dụng thông tin từ system instruction để phát triển nội dung. * Danh sách (Lists): * Sử dụng danh sách không có thứ tự (Unordered Lists - dùng dấu *, -, hoặc +) khi liệt kê các mục không cần sắp xếp theo thứ tự. Lấy thông tin từ các mục liệt kê trong system instruction. * Sử dụng danh sách có thứ tự (Ordered Lists - dùng số 1., 2., 3.) khi liệt kê các bước thực hiện, các giai đoạn theo trình tự thời gian hoặc mức độ quan trọng. Dựa vào trình tự các bước trong system instruction (nếu có). * Bảng (Tables): Sử dụng bảng khi cần trình bày dữ liệu có cấu trúc, các thông số kỹ thuật, so sánh các đặc điểm... Chuyển đổi các thông tin dạng bảng trong system instruction (nếu có) sang định dạng bảng Markdown. * Định dạng văn bản (Formatting): * Sử dụng in đậm (bold - **...** hoặc __...__) để nhấn mạnh các từ khóa, các ý chính, các cảnh báo quan trọng. * Sử dụng in nghiêng (italic - *...* hoặc _..._) để làm nổi bật các thuật ngữ, tên riêng, hoặc các lưu ý. Yêu cầu bổ sung: * Kết hợp system instruction: Hãy vận dụng tất cả thông tin liên quan và hữu ích từ system instruction mà bạn đã được huấn luyện để tạo ra nội dung đầy đủ và chính xác cho chủ đề này. * Độ dài phù hợp: Nội dung phải đủ dài và chi tiết để bao quát đầy đủ thông tin từ system instruction, nhưng cũng cần cô đọng, súc tích. * Ngôn ngữ: Sử dụng ngôn ngữ phù hợp với chủ đề, văn phong, dễ hiểu. * Chính tả và ngữ pháp: Đảm bảo không có lỗi chính tả và ngữ pháp. * Cấu trúc Markdown: Trình bày đúng chuẩn Markdown để hiển thị đẹp mắt. **Hãy suy nghĩ từng bước và đảm bảo bạn hiểu rõ yêu cầu trước khi bắt đầu viết.
+
+
+2025-03-25 10:12:11,889 - Dummy-2 - INFO - write_to_file E:/Windows Works/tiva/tiva_ai/data/data-2/new_content/du_lich_phu_yen/du_lich_phu_yen_content_by_bulk_headings_1_response.txt
+2025-03-25 10:12:11,895 - Dummy-2 - INFO -  end write_to_file E:/Windows Works/tiva/tiva_ai/data/data-2/new_content/du_lich_phu_yen/du_lich_phu_yen_content_by_bulk_headings_1_response.txt
+2025-03-25 10:12:11,911 - Dummy-2 - INFO - prompt: Dựa vào tất cả dữ liệu đã cung cấp, số liệu cụ thể từ dữ liệu đầu vào, hãy hoàn thiện cho tôi các phần heading sau: 7. Các Khu Vực Khác và Điểm Đến Tiêu Biểu (15 Địa Điểm), 8. Ẩm Thực Phú Yên: Những Món Ngon Không Thể Bỏ Lỡ (20 Món), mỗi heading viết thành một bài cụ thể. Không lặp lại 7. Các Khu Vực Khác và Điểm Đến Tiêu Biểu (15 Địa Điểm), 8. Ẩm Thực Phú Yên: Những Món Ngon Không Thể Bỏ Lỡ (20 Món) trong câu trả lời tương ứng. Đảm bảo câu trả lời không bị trùng ý với phần liền kề gần nhất. Có thêm yếu tố EEAT, trải nghiệm cá nhân vào, tuân thủ đầy đủ yêu cầu của prompt hướng dẫn. Tạo bảng Table theo cấu trúc Markdown nếu phù hợp.
+Bạn là một trợ lý viết lách chuyên nghiệp, được huấn luyện với một system instruction chi tiết (bạn đã có sẵn, không cần cung cấp lại). Nhiệm vụ của bạn là tạo ra nội dung chất lượng cao theo cấu trúc Markdown dựa trên system instruction đó và chủ đề được cung cấp. Đoạn văn (Paragraphs): Viết các đoạn văn mô tả, giải thích, hướng dẫn... cho từng phần (H2, H3, H4) một cách rõ ràng, mạch lạc và dễ hiểu. Sử dụng thông tin từ system instruction để phát triển nội dung. * Danh sách (Lists): * Sử dụng danh sách không có thứ tự (Unordered Lists - dùng dấu *, -, hoặc +) khi liệt kê các mục không cần sắp xếp theo thứ tự. Lấy thông tin từ các mục liệt kê trong system instruction. * Sử dụng danh sách có thứ tự (Ordered Lists - dùng số 1., 2., 3.) khi liệt kê các bước thực hiện, các giai đoạn theo trình tự thời gian hoặc mức độ quan trọng. Dựa vào trình tự các bước trong system instruction (nếu có). * Bảng (Tables): Sử dụng bảng khi cần trình bày dữ liệu có cấu trúc, các thông số kỹ thuật, so sánh các đặc điểm... Chuyển đổi các thông tin dạng bảng trong system instruction (nếu có) sang định dạng bảng Markdown. * Định dạng văn bản (Formatting): * Sử dụng in đậm (bold - **...** hoặc __...__) để nhấn mạnh các từ khóa, các ý chính, các cảnh báo quan trọng. * Sử dụng in nghiêng (italic - *...* hoặc _..._) để làm nổi bật các thuật ngữ, tên riêng, hoặc các lưu ý. Yêu cầu bổ sung: * Kết hợp system instruction: Hãy vận dụng tất cả thông tin liên quan và hữu ích từ system instruction mà bạn đã được huấn luyện để tạo ra nội dung đầy đủ và chính xác cho chủ đề này. * Độ dài phù hợp: Nội dung phải đủ dài và chi tiết để bao quát đầy đủ thông tin từ system instruction, nhưng cũng cần cô đọng, súc tích. * Ngôn ngữ: Sử dụng ngôn ngữ phù hợp với chủ đề, văn phong, dễ hiểu. * Chính tả và ngữ pháp: Đảm bảo không có lỗi chính tả và ngữ pháp. * Cấu trúc Markdown: Trình bày đúng chuẩn Markdown để hiển thị đẹp mắt. **Hãy suy nghĩ từng bước và đảm bảo bạn hiểu rõ yêu cầu trước khi bắt đầu viết.
+
+
+2025-03-25 10:12:32,855 - Dummy-2 - INFO - write_to_file E:/Windows Works/tiva/tiva_ai/data/data-2/new_content/du_lich_phu_yen/du_lich_phu_yen_content_by_bulk_headings_2_response.txt
+2025-03-25 10:12:32,861 - Dummy-2 - INFO -  end write_to_file E:/Windows Works/tiva/tiva_ai/data/data-2/new_content/du_lich_phu_yen/du_lich_phu_yen_content_by_bulk_headings_2_response.txt
+2025-03-25 10:12:32,864 - Dummy-2 - INFO - finish get_content_by_heading with keyword du_lich_phu_yen, api_key AIzaSyB9rmHwa0oLIFTNXe6AW4rsAY-lkX93oQk
+2025-03-25 10:12:32,867 - Dummy-2 - INFO - start get_title_and_sapo_with_chat with keyword du_lich_phu_yen, api_key AIzaSyB9rmHwa0oLIFTNXe6AW4rsAY-lkX93oQk
+2025-03-25 10:12:38,493 - Dummy-2 - INFO - write_to_file E:/Windows Works/tiva/tiva_ai/data/data-2/new_content/du_lich_phu_yen/du_lich_phu_yen_title_and_sapo_response.txt
+2025-03-25 10:12:38,498 - Dummy-2 - INFO -  end write_to_file E:/Windows Works/tiva/tiva_ai/data/data-2/new_content/du_lich_phu_yen/du_lich_phu_yen_title_and_sapo_response.txt
+2025-03-25 10:12:38,502 - Dummy-2 - INFO - finish get_sapo_with_chat with keyword du_lich_phu_yen, api_key AIzaSyB9rmHwa0oLIFTNXe6AW4rsAY-lkX93oQk
+2025-03-25 10:12:38,505 - Dummy-2 - INFO - start make_final_post with keyword du_lich_phu_yen, api_key AIzaSyB9rmHwa0oLIFTNXe6AW4rsAY-lkX93oQk
+2025-03-25 10:12:38,509 - Dummy-2 - INFO - Started make_final_post du_lich_phu_yen
+2025-03-25 10:12:38,512 - Dummy-2 - INFO - first_keyword_content_folder_path: E:/Windows Works/tiva/tiva_ai/data/data-2/new_content/du_lich_phu_yen
+2025-03-25 10:12:38,519 - Dummy-2 - INFO - content_files: ['du_lich_phu_yen_content_by_bulk_headings_0_response.txt', 'du_lich_phu_yen_content_by_bulk_headings_1_response.txt', 'du_lich_phu_yen_content_by_bulk_headings_2_response.txt']
+2025-03-25 10:12:38,527 - Dummy-2 - INFO - Finished make_final_post du_lich_phu_yen
+2025-03-25 10:12:38,531 - Dummy-2 - INFO - finish make_final_post with keyword du_lich_phu_yen, api_key AIzaSyB9rmHwa0oLIFTNXe6AW4rsAY-lkX93oQk
+2025-03-25 10:12:38,535 - Dummy-2 - INFO - finish summarize_and_rewrite_with_chat with keyword du_lich_phu_yen, api_key AIzaSyB9rmHwa0oLIFTNXe6AW4rsAY-lkX93oQk
+2025-03-25 10:12:38,538 - Dummy-2 - INFO - start convert final post of du_lich_phu_yen to html post.
+2025-03-25 10:12:38,621 - Dummy-2 - INFO - end convert final post of du_lich_phu_yen to html post.
+2025-03-25 10:12:38,624 - Dummy-2 - INFO - start push du_lich_phu_yen  html post to wordpress.
+2025-03-25 10:12:38,655 - Dummy-2 - INFO - ACCOUNT_DATA: {'url': 'https://ketcongnghe.com/api/post/create-post', 'headers': {'User': 'api-crawler', 'Password': 'ApiCrawler@123', 'Cookie': 'laravel_session=eyJpdiI6IlQ4OEY4ZG9keDJPdzRJWUZuNVFTRFE9PSIsInZhbHVlIjoiWGFHSFg3NENZbnRWZGlmU25GaXRqcHplNm9nOE1OdUR3aTJcL0grMVR3VVFGelhiK1o3ZFdpYStGV3dNckFFZTFERlNONm1ESHlmNXRXejVEOVdwdkJRPT0iLCJtYWMiOiIxMDJlNWZmZDZiZWQxMmJhMWI3N2IxODA1NzlhZjRjNzlkZTgwOGYyZTE2YWExZjlkYjdlODZhMjE4ZTYwNjc3In0%3D'}}
+2025-03-25 10:12:38,932 - Dummy-2 - INFO - Nội dung trả về: {'status': 200, 'data': 775781}
+2025-03-25 10:12:38,937 - Dummy-2 - INFO - <Response [200]>
+2025-03-25 10:12:38,941 - Dummy-2 - INFO - Successfully pushed du_lich_phu_yen html post to wordpress.
+2025-03-25 10:12:38,944 - Dummy-2 - INFO - du lịch phú yên
+2025-03-25 10:12:38,948 - Dummy-2 - INFO - end push du_lich_phu_yen  html post to wordpress.
+2025-03-25 10:12:38,958 - Dummy-2 - INFO - finished
+2025-03-25 10:12:38,962 - Dummy-2 - INFO - 
+Request Counts per API key Model:
+2025-03-25 10:12:38,967 - Dummy-2 - INFO - API key Model: AIzaSyB9rmHwa0oLIFTNXe6AW4rsAY-lkX93oQk, Count: 8
+2025-03-25 10:12:38,969 - Dummy-2 - INFO - Create_New_Content 17
+2025-03-25 10:12:38,972 - Dummy-2 - INFO - write_keywords_result_log SUCCESS_KEYWORDS_CACHE_LIST: ['du lịch lâm đồng', 'du lịch phú yên']
+2025-03-25 10:12:38,977 - Dummy-2 - INFO - write_keywords_result_log FAIL_KEYWORDS_CACHE_LIST: []
+2025-03-25 10:12:38,981 - Dummy-2 - INFO - Create_New_Content 18
+2025-03-25 10:12:38,984 - Dummy-2 - INFO - Create_New_Content 2
+2025-03-25 10:15:38,990 - Dummy-2 - INFO - Create_New_Content 19
+2025-03-25 10:15:38,993 - Dummy-2 - INFO - No more extract file paths in queue for now. Waiting for create_new_content to finish...
+2025-03-25 10:15:38,995 - Dummy-2 - INFO - Create_New_Content 20
+2025-03-25 10:15:38,997 - Dummy-2 - INFO - Create_New_Content 25
+2025-03-25 10:15:39,000 - Dummy-2 - INFO - Create_New_Content 26
+2025-03-25 10:15:39,002 - Dummy-2 - INFO - Create_New_Content 27
+2025-03-25 10:15:39,005 - Dummy-2 - INFO - Create_New_Content 35
+2025-03-25 10:15:39,010 - Dummy-2 - INFO - Done
+2025-03-25 10:15:39,013 - Dummy-2 - INFO - Execution time: 5 minutes and 47 seconds
+2025-03-25 10:19:24,155 - MainThread - INFO - [SYSTEM] Đóng hệ thống.
+2025-08-26 20:47:16,663 - MainThread - INFO - [SYSTEM] Khởi động hệ thống
+2025-08-26 20:47:16,668 - MainThread - INFO - [SYSTEM] Khởi động hệ thống
+2025-08-26 20:47:16,679 - MainThread - INFO - [SYSTEM] Khởi động hệ thống
+2025-08-26 20:50:16,124 - MainThread - INFO - [SYSTEM] Khởi động hệ thống
+2025-08-26 20:50:16,125 - MainThread - INFO - [SYSTEM] Khởi động hệ thống
+2025-08-26 20:50:16,127 - MainThread - INFO - [SYSTEM] Khởi động hệ thống
+2025-08-26 20:51:04,264 - MainThread - INFO - start app
+2025-08-26 20:52:49,936 - MainThread - INFO - start app
+2025-08-26 20:53:00,308 - MainThread - INFO - crawl_links_args: {'driver': <seleniumbase.undetected.Chrome (session="5854b8526d09530fd4d4199c472be495")>, 'list_medatada_of_sub_folder': [], 'list_search_engine': ['https://duckduckgo.com/'], 'number_of_links_per_search_keyword': 5, 'links_queue': <queue.Queue object at 0x000001AEFD508CD0>}
+2025-08-26 20:53:00,312 - MainThread - INFO - ====== WebDriver manager ======
+2025-08-26 20:53:01,560 - MainThread - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-26 20:53:01,687 - MainThread - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-26 20:53:01,794 - MainThread - INFO - There is no [win64] chromedriver "139.0.7258.138" for browser google-chrome "139.0.7258" in cache
+2025-08-26 20:53:01,805 - MainThread - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-26 20:53:06,524 - MainThread - INFO - WebDriver version 139.0.7258.138 selected
+2025-08-26 20:53:06,532 - MainThread - INFO - Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/139.0.7258.138/win32/chromedriver-win32.zip
+2025-08-26 20:53:06,533 - MainThread - INFO - About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/139.0.7258.138/win32/chromedriver-win32.zip
+2025-08-26 20:53:06,786 - MainThread - INFO - Driver downloading response is 200
+2025-08-26 20:53:07,657 - MainThread - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-26 20:53:08,724 - MainThread - INFO - Driver has been saved in cache [C:\Users\NgocHoa\.wdm\drivers\chromedriver\win64\139.0.7258.138]
+2025-08-26 20:53:13,645 - MainThread - INFO - crawl_data_args: {'driver': <selenium.webdriver.chrome.webdriver.WebDriver (session="2f5b466a6e682bd51ed4753b526e84d9")>, 'links_queue': <queue.Queue object at 0x000001AEFD508CD0>, 'extract_file_path_queue': <queue.Queue object at 0x000001AEFEF15A20>}
+2025-08-26 20:53:27,284 - MainThread - INFO - start app
+2025-08-26 20:53:29,904 - MainThread - INFO - crawl_links_args: {'driver': <seleniumbase.undetected.Chrome (session="da80ebf6aa45465d27abc574507971fc")>, 'list_medatada_of_sub_folder': [], 'list_search_engine': ['https://duckduckgo.com/'], 'number_of_links_per_search_keyword': 5, 'links_queue': <queue.Queue object at 0x000001AEFD508CD0>}
+2025-08-26 20:53:29,905 - MainThread - INFO - ====== WebDriver manager ======
+2025-08-26 20:53:31,164 - MainThread - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-26 20:53:31,284 - MainThread - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-26 20:53:31,396 - MainThread - INFO - Driver [C:\Users\NgocHoa\.wdm\drivers\chromedriver\win64\139.0.7258.138\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-26 20:53:32,676 - MainThread - INFO - crawl_data_args: {'driver': <selenium.webdriver.chrome.webdriver.WebDriver (session="6b38e3f25867fe3067d0c80e8464b310")>, 'links_queue': <queue.Queue object at 0x000001AEFD508CD0>, 'extract_file_path_queue': <queue.Queue object at 0x000001AEFEF15A20>}
+2025-08-26 20:54:20,084 - MainThread - INFO - [SYSTEM] Đóng hệ thống.
+2025-08-26 20:55:15,360 - MainThread - INFO - [SYSTEM] Khởi động hệ thống
+2025-08-26 20:55:15,360 - MainThread - INFO - [SYSTEM] Khởi động hệ thống
+2025-08-26 20:55:15,364 - MainThread - INFO - [SYSTEM] Khởi động hệ thống
+2025-08-26 21:05:07,642 - MainThread - INFO - start app
+2025-08-26 21:05:14,524 - MainThread - INFO - crawl_links_args: {'driver': <seleniumbase.undetected.Chrome (session="a4448160ec069eaf5446042e932c702f")>, 'list_medatada_of_sub_folder': [], 'list_search_engine': ['https://duckduckgo.com/'], 'number_of_links_per_search_keyword': 5, 'links_queue': <queue.Queue object at 0x000001B992FE8CD0>}
+2025-08-26 21:05:14,539 - MainThread - INFO - ====== WebDriver manager ======
+2025-08-26 21:05:15,975 - MainThread - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-26 21:05:16,124 - MainThread - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-26 21:05:16,256 - MainThread - INFO - Driver [C:\Users\NgocHoa\.wdm\drivers\chromedriver\win64\139.0.7258.138\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-26 21:05:17,534 - MainThread - INFO - crawl_data_args: {'driver': <selenium.webdriver.chrome.webdriver.WebDriver (session="dfd802e2ddf1992bef33470353e9e273")>, 'links_queue': <queue.Queue object at 0x000001B992FE8CD0>, 'extract_file_path_queue': <queue.Queue object at 0x000001B994AB5A20>}
+2025-08-26 21:07:17,555 - Dummy-1 - INFO - No more links in queue for now. Waiting for get_links to finish...
